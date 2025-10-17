@@ -1,0 +1,5 @@
+{
+  "name": "Super Trunfo Card Game",
+  "description": "A 'Super Trunfo' style card game application where you can create and manage your own collection of cards and draw them randomly in an arena.",
+  "requestFramePermissions": []
+}
